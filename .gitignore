@@ -1,0 +1,49 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ── Virtual Environments ────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Distribution / Packaging ────────────────────────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ── Installer Logs ──────────────────────────────────────────────────────────
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── IDE / Editor ────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ── OS Generated ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Scraper Output (regenerated on every run) ───────────────────────────────
+*.csv
+*.xlsx
+
+# ── Selenium / Chrome ───────────────────────────────────────────────────────
+chromedriver
+chromedriver.exe
+geckodriver
+geckodriver.exe
+
+# ── Misc ────────────────────────────────────────────────────────────────────
+*.log
+.env
